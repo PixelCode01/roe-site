@@ -1,0 +1,15 @@
+order,region,item,qty,price
+A100,North,idli,7,62
+A101,North,vada,9,26
+A102,South,vada,7,26
+A103,North,tea,1,24
+A104,South,samosa,9,90
+A105,West,dosa,8,85
+A106,North,idli,9,62
+A107,North,tea,4,24
+A108,West,vada,3,26
+A109,West,samosa,9,90
+A110,East,dosa,6,85
+A111,East,dosa,7,85
+A112,West,vada,7,26
+A113,South,samosa,8,90
