@@ -1,0 +1,17 @@
+order,region,item,qty,price
+A100,West,dosa,9,56
+A101,North,dosa,1,56
+A102,North,dosa,4,56
+A103,North,juice,5,38
+A104,North,idli,9,73
+A105,South,lassi,1,31
+A106,South,dosa,5,56
+A107,East,juice,2,38
+A108,East,idli,8,73
+A109,West,lassi,3,31
+A110,North,juice,9,38
+A111,West,samosa,8,76
+A112,North,dosa,5,56
+A113,East,dosa,3,56
+A114,North,dosa,4,56
+A115,East,dosa,7,56
